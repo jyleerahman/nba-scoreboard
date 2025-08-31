@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    
+    <body>
+        <div class="container">
+            <div>
+                <h3 class="team-name">HOME</h3>
+                <p id="home-total-score">0</p>
+                <div id="get-score">
+                    <button id="plusone" onclick="homeget1Score()">+1</button>
+                    <button id="plustwo" onclick="homeget2Score()">+2</button>
+                    <button id="plusthree" onclick="homeget3Score()">+3</button>
+                </div>
+            </div>
+            <div>
+                <h3 class="team-name">AWAY</h3>
+                <p id="guest-total-score">0</p>
+                <div id="get-score">
+                    <button id="plusone" onclick="guestget1Score()">+1</button>
+                    <button id="plustwo" onclick="guestget2Score()">+2</button>
+                    <button id="plusthree" onclick="guestget3Score()">+3</button>
+                </div>
+            </div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
